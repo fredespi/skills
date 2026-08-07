@@ -1,12 +1,12 @@
 # WIP: Package the amd/skills behavioral-eval harness as a reusable dependency
 
-**Stage:** 4-design — planning done, no harness code written yet
+**Stage:** 5-awaiting-design-approval — technical design written; awaiting fres's design gate
 **Branch:** feat-eai-7914-behavioral-harness-package
 **Pre-PR-check:** none
 **Ticket:** EAI-7914 (Jira, project EAI, Feature, component `skills`) · WL-373
 **Repo:** fork `fredespi/skills` of `amd/skills`
 **Worktree:** `~/Developer/amd-skills-wt/feat-eai-7914-behavioral-harness-package`
-**Last Updated:** 2026-08-07
+**Last Updated:** 2026-08-08
 
 > Full handoff/scratch context lives at the worktree root:
 > `~/Developer/amd-skills-wt/feat-eai-7914-behavioral-harness-package/WIP-EAI-7914.md`
@@ -84,3 +84,8 @@ Then proceed to implementation (write harness code against #1+#2 scope).
   - Autodiscovery: `skills/` then `.agents/skills/`.
   - **Major behavior pivot**: agent runs stay real/live; LLM judge replaced with deterministic BDD-style matchers (Given/When/Then) over transcript/tools/workspace evidence. Judge becomes explicit opt-in escape hatch. Stub backend scope (#4) DEPRECATED.
 - Ready to begin technical design document for #1+#2 scope.
+
+### 2026-08-08
+- Technical design fully drafted and ready to write into worktree handoff doc (WIP-EAI-7914.md).
+- Package structure, decoupling strategy, and BDD matcher vocabulary documented; session awaiting user unblock to commit design to file.
+- WIP staged at design-approval gate (stage 5).
