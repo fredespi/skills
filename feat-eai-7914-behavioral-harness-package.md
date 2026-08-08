@@ -61,14 +61,9 @@ First consumer / proof: the `review-code` skill (canonical: silogen/dev-tooling 
 
 **LLM judge fate:** Keep as **explicit opt-in escape hatch** for genuinely fuzzy expectations; make deterministic matchers the default/encouraged path. Ship strong deterministic matcher vocabulary: `used_tool()`, `did_not_use_tool()`, `ran_command()`, `file_matches(path, regex)`, `output_contains()`, etc.
 
-## Next Steps
-Begin technical design (design document to worktree WIP-EAI-7914.md):
-- Finalize #1 decoupling strategy (SKILLS_DIR parameter, pytest.ini fix, drop claude_eval).
-- Finalize #2 package structure (pyproject.toml, top-level `skill_eval` module, public API).
-- Document new BDD matcher vocabulary (deterministic assertions replacing LLM judge).
-- Design graceful judge opt-in for fuzzy cases.
+## Blockers
 
-Then proceed to implementation (write harness code against #1+#2 scope).
+**BLOCKED (awaiting user decision):** Design approved? Move Stage to `6-implementation` to begin #1 (decoupling). If requesting revisions, provide feedback and design will be updated.
 
 ## Work Log
 
@@ -86,6 +81,6 @@ Then proceed to implementation (write harness code against #1+#2 scope).
 - Ready to begin technical design document for #1+#2 scope.
 
 ### 2026-08-08
-- Technical design fully drafted and ready to write into worktree handoff doc (WIP-EAI-7914.md).
-- Package structure, decoupling strategy, and BDD matcher vocabulary documented; session awaiting user unblock to commit design to file.
-- WIP staged at design-approval gate (stage 5).
+- Technical design written and committed to worktree (WIP-EAI-7914.md).
+- Locked decisions: package `skill-eval` → `from skill_eval import claude`; skills-dir autodiscovery (explicit arg → `$SKILLS_DIR` → `skills/` → `.agents/skills/`); BDD/deterministic grading redesign deferred to follow-up PR.
+- WIP at stage 5 (design-approval gate) awaiting user approval to proceed to #1 implementation.
