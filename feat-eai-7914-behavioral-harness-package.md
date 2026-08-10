@@ -63,7 +63,7 @@ First consumer / proof: the `review-code` skill (canonical: silogen/dev-tooling 
 
 ## Blockers
 
-**BLOCKED (awaiting user):** User reviewing alignment of design proposal against EAI-7914 ticket scope. Draft ticket description update (rewriting scope #3 from stub-agent mode → deterministic BDD grading) prepared; awaiting user review and approval before updating Jira and proceeding to implementation stage.
+**BLOCKED (awaiting user):** Approve the design and move WIP Stage to `6-implementation` (or say go) before implementation begins. EAI-7914's description has been updated and verified, including the revised scope #4 for deterministic Gherkin grading.
 
 ## Work Log
 
@@ -87,4 +87,4 @@ First consumer / proof: the `review-code` skill (canonical: silogen/dev-tooling 
 
 ### 2026-08-10
 - Aligned design proposal against EAI-7914 ticket scope; identified one divergence: ticket scope #3 asks for stub/offline agent mode, but design rejected that in favor of keeping agent runs live and replacing LLM judge with deterministic BDD grading.
-- Drafted ticket description rewrite to resolve divergence (reframe scope #3 from stub-agent-mode → deterministic-Gherkin-grading); awaiting user review before updating Jira and proceeding to implementation.
+- Updated and verified the EAI-7914 description with the revised deterministic-Gherkin-grading scope and staged delivery plan; implementation remains gated on design approval.
