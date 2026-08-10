@@ -6,7 +6,7 @@
 **Ticket:** EAI-7914 (Jira, project EAI, Feature, component `skills`) · WL-373
 **Repo:** fork `fredespi/skills` of `amd/skills`
 **Worktree:** `~/Developer/amd-skills-wt/feat-eai-7914-behavioral-harness-package`
-**Last Updated:** 2026-08-08
+**Last Updated:** 2026-08-10
 
 > Full handoff/scratch context lives at the worktree root:
 > `~/Developer/amd-skills-wt/feat-eai-7914-behavioral-harness-package/WIP-EAI-7914.md`
@@ -63,7 +63,7 @@ First consumer / proof: the `review-code` skill (canonical: silogen/dev-tooling 
 
 ## Blockers
 
-**BLOCKED (awaiting user decision):** Design approved? Move Stage to `6-implementation` to begin #1 (decoupling). If requesting revisions, provide feedback and design will be updated.
+**BLOCKED (awaiting user):** User reviewing alignment of design proposal against EAI-7914 ticket scope. Draft ticket description update (rewriting scope #3 from stub-agent mode → deterministic BDD grading) prepared; awaiting user review and approval before updating Jira and proceeding to implementation stage.
 
 ## Work Log
 
@@ -84,3 +84,7 @@ First consumer / proof: the `review-code` skill (canonical: silogen/dev-tooling 
 - Technical design written and committed to worktree (WIP-EAI-7914.md).
 - Locked decisions: package `skill-eval` → `from skill_eval import claude`; skills-dir autodiscovery (explicit arg → `$SKILLS_DIR` → `skills/` → `.agents/skills/`); BDD/deterministic grading redesign deferred to follow-up PR.
 - WIP at stage 5 (design-approval gate) awaiting user approval to proceed to #1 implementation.
+
+### 2026-08-10
+- Aligned design proposal against EAI-7914 ticket scope; identified one divergence: ticket scope #3 asks for stub/offline agent mode, but design rejected that in favor of keeping agent runs live and replacing LLM judge with deterministic BDD grading.
+- Drafted ticket description rewrite to resolve divergence (reframe scope #3 from stub-agent-mode → deterministic-Gherkin-grading); awaiting user review before updating Jira and proceeding to implementation.
